@@ -1,0 +1,13 @@
+<mvc:View controllerName="com.bhanuprasanna.project4.project4.controller.Main2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="New Textline">
+    <content>
+    <VBox id="_IDGenVBox">
+    <Text id="_IDGenText1" text="Bhanuprasanna" width="100%"/>
+    <Text id="_IDGenText2" text="CSE" class="sapUiSmallMarginBottom"/>
+    <Text id="_IDGenText3" text="My name is Bhanuprasanna, and I am an aspiring SAP professional with a strong interest in building a career in SAP Sales and Distribution (SD). I have a good understanding of SAP fundamentals, including enterprise structure, organizational units, business processes, and real-time integration between different SAP modules. I have hands-on exposure to key SD concepts such as company code, sales organization, distribution channels, divisions, sales areas, pricing, shipping points, and billing processes. Along with functional knowledge, I am continuously improving my technical and analytical skills to understand how SAP supports real-world business scenarios. I am passionate about learning new SAP technologies, adapting to business requirements, and contributing effectively to organizational growth. I consider myself a quick learner, self-motivated, and disciplined individual with good communication skills and a positive attitude toward teamwork. My goal is to start my career as an SAP consultant, gain practical project experience, and grow into a skilled professional who can deliver value-driven SAP solutions to clients." width="90%" wrapping="true" class="sapUiSamllMarginTop"/>
+    </VBox>
+    </content>
+    </Page>
+</mvc:View>
